@@ -1,0 +1,23 @@
+﻿<Window x:Class="ClientApplication.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ClientApplication"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Label x:Name="IPAddressLabel" Content="Ip Address" HorizontalAlignment="Left" Margin="101,56,0,0" VerticalAlignment="Top"/>
+        <Label x:Name="PortLabel" Content="Port" HorizontalAlignment="Left" Margin="120,127,0,0" VerticalAlignment="Top"/>
+        <Button x:Name="LogOutBtn" Content="Log Out" HorizontalAlignment="Left" Margin="139,192,0,0" VerticalAlignment="Top" Height="25" Width="68" Click="LogOutBtn_Click"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="159,264,0,0" VerticalAlignment="Top"/>
+        <Button Content="Share File" HorizontalAlignment="Left" Margin="459,278,0,0" VerticalAlignment="Top" Height="22" Width="72" Click="Button_Click_1" />
+        <ListBox x:Name="SharedFilesList" d:ItemsSource="{Binding SharedFiles}" Margin="364,100,267,163" />
+        <Label Content="Shared Files" HorizontalAlignment="Left" Margin="400,69,0,0" VerticalAlignment="Top"/>
+        <ListBox x:Name="ResultsFilesList" d:ItemsSource="{Binding ResultFiles}" Margin="589,100,42,163" SelectionChanged="ResultsFilesList_SelectionChanged" />
+        <Label Content="Result Files" HorizontalAlignment="Left" Margin="637,64,0,0" VerticalAlignment="Top"/>
+
+
+
+    </Grid>
+</Window>

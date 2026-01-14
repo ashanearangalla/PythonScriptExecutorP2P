@@ -1,0 +1,6 @@
+D:\Ashane\My Projects\Assignment2\DBWebService\APIClasses\obj\Debug\APIClasses.csproj.AssemblyReference.cache
+D:\Ashane\My Projects\Assignment2\DBWebService\APIClasses\obj\Debug\APIClasses.csproj.CoreCompileInputs.cache
+D:\Ashane\My Projects\Assignment2\DBWebService\APIClasses\bin\Debug\APIClasses.dll
+D:\Ashane\My Projects\Assignment2\DBWebService\APIClasses\bin\Debug\APIClasses.pdb
+D:\Ashane\My Projects\Assignment2\DBWebService\APIClasses\obj\Debug\APIClasses.dll
+D:\Ashane\My Projects\Assignment2\DBWebService\APIClasses\obj\Debug\APIClasses.pdb

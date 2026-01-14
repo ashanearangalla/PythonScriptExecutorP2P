@@ -1,0 +1,23 @@
+﻿<Window x:Class="ClientApplication.JobBoard"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ClientApplication"
+        mc:Ignorable="d"
+        Title="JobBoard" Height="450" Width="800">
+    <Grid>
+        <ListView ItemsSource="{Binding Jobs}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Job ID" DisplayMemberBinding="{Binding JobID}" />
+                    <GridViewColumn Header="File" DisplayMemberBinding="{Binding FileName}" />
+                    <GridViewColumn Header="Status" DisplayMemberBinding="{Binding Status}" />
+                </GridView>
+            </ListView.View>
+        </ListView>
+        
+        <Label Content="Completed Jobs" HorizontalAlignment="Left" Margin="642,84,0,0" VerticalAlignment="Top"/>
+
+    </Grid>
+</Window>
